@@ -1,0 +1,2 @@
+Notes TP Git niveau 1 - Amaury Dudillieu Tison
+Commandes vues : git init, git status, git add, git commit, git log.
